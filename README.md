@@ -7,7 +7,7 @@
      style="width: 100%; height: auto; display: block; background: white; padding: 20px; border-radius: 12px;">
 
 <p align="center">
-  <a href="https://dislageronima.github.io/.github/qgis-software" target="_blank" rel="noopener noreferrer">
+  <a href="https://anidyamotro.github.io/.github/qgis-software" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Get_Qgis_Software-2ea44f?style=for-the-badge&logo=qgis&logoColor=white" alt="Get Qgis Software" width="250">
   </a>
 </p>
